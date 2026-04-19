@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IQAC | Internal Quality Assurance Cell</title>
+    <style>
+        /* CSS - The Design */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; line-height: 1.6; color: #333; }
+        
+        /* Navigation */
+        nav { background: #003366; color: white; padding: 1rem; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+        nav .logo { font-size: 1.5rem; font-weight: bold; }
+        nav ul { list-style: none; display: flex; margin: 0; }
+        nav ul li { margin-left: 20px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: 500; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(0,51,102,0.8), rgba(0,51,102,0.8)), url('https://images.unsplash.com/photo-1523050853063-915895389657?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); 
+                background-size: cover; background-position: center; height: 400px; color: white; 
+                display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 0 20px; }
+        .hero h1 { font-size: 3rem; margin-bottom: 10px; }
+
+        /* Main Content */
+        .container { max-width: 1100px; margin: auto; padding: 2rem; }
+        .section-title { text-align: center; margin-bottom: 40px; color: #003366; border-bottom: 3px solid #003366; display: inline-block; left: 50%; position: relative; transform: translateX(-50%); }
+
+        /* Grid for Documents/Links */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { border: 1px solid #ddd; padding: 20px; border-radius: 8px; transition: 0.3s; background: #f9f9f9; }
+        .card:hover { box-shadow: 0 5px 15px rgba(0,0,0,0.1); transform: translateY(-5px); }
+        .card h3 { color: #003366; margin-top: 0; }
+        .btn { display: inline-block; background: #003366; color: white; padding: 10px 15px; text-decoration: none; border-radius: 5px; margin-top: 10px; font-size: 0.9rem; }
+
+        /* Footer */
+        footer { background: #222; color: white; text-align: center; padding: 2rem 0; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Institutional IQAC</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#documents">Documents</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Internal Quality Assurance Cell</h1>
+        <p>Committed to maintaining the highest standards of academic excellence and institutional growth.</p>
+    </section>
+
+    <div class="container">
+        
+        <!-- About Section -->
+        <section id="about" style="text-align: center; margin-bottom: 60px;">
+            <h2 class="section-title">Our Vision & Mission</h2>
+            <p>The IQAC is a catalyst for institutional quality enhancement. We strive to internalize a culture of quality and excellence through systematic monitoring, evaluation, and planning.</p>
+        </section>
+
+        <!-- Documents Section -->
+        <section id="documents">
+            <center><h2 class="section-title">Quality Repository</h2></center>
+            <div class="grid">
+                <div class="card">
+                    <h3>AQAR Reports</h3>
+                    <p>Annual Quality Assurance Reports for the last 5 years.</p>
+                    <a href="#" class="btn">Download PDFs</a>
+                </div>
+                <div class="card">
+                    <h3>Strategic Plan</h3>
+                    <p>Vision 2030: Our roadmap for academic and infrastructural growth.</p>
+                    <a href="#" class="btn">View Plan</a>
+                </div>
+                <div class="card">
+                    <h3>Meeting Minutes</h3>
+                    <p>Official records of IQAC committee meetings and resolutions.</p>
+                    <a href="#" class="btn">Access Archives</a>
+                </div>
+                <div class="card">
+                    <h3>Quality Policy</h3>
+                    <p>The core principles guiding the quality standards of our institution.</p>
+                    <a href="#" class="btn">Read Policy</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer id="contact">
+        <p>&copy; 2023 Institutional IQAC | Contact: iqac@college.edu | Phone: +123 456 789</p>
+    </footer>
+
+</body>
+</html>
